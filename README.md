@@ -1,2 +1,3 @@
 # Assignments-Of-DS
 There are total 20 assignments of DS 
+This repository contains my data science assignments, where I have worked on real-world datasets to learn and apply different data science skills. The work includes collecting and cleaning data, exploring it through visualizations, and finding patterns using statistics and machine learning. All assignments are done in Python using popular tools like Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn. Each assignment shows step-by-step processes like preparing the data, choosing the right methods, building models, and checking their performance. This repository is a collection of my learning journey and a place to showcase my data science skills in a simple and practical way.
